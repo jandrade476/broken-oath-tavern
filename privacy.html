@@ -21,10 +21,10 @@
     <li>Dungeon Master account details, including email address and account identifier.</li>
     <li>Session details such as titles, descriptions, dates, time zones, and settings.</li>
     <li>Participant names and availability responses entered for sessions.</li>
-    <li>Technical information needed for authentication, session access, and request-rate limits.</li>
+    <li>Technical information needed for authentication, session access, and request-rate limits, including IP addresses and identifiers derived from them.</li>
   </ul>
   <h2>How information is used and shared</h2>
-  <p>We use this information to provide sign-in, coordinate sessions, process account deletion requests, send deletion notifications, and protect the service from misuse. Session owners can view responses to their sessions. Session settings control whether individual responses are visible to other participants.</p>
+  <p>We use this information to provide sign-in, coordinate sessions, process account deletion requests, send deletion notifications, and protect the service from misuse. For example, we derive rate-limit identifiers from IP addresses to limit abusive requests. Session owners can view responses to their sessions. Session settings control whether individual responses are visible to other participants.</p>
   <p>We use Supabase for hosting and authentication and Gmail for account-deletion notifications. These providers process information needed to provide their services.</p>
   <h2>Retention and account deletion</h2>
   <p>We keep account and session information as needed to provide the service. A signed-in Dungeon Master can request account deletion in Account Settings. Deletion removes the account's owned sessions and associated participant responses and availability, as well as that account's participation in other sessions. The app explains the effects before a request is submitted.</p>
