@@ -14,7 +14,7 @@
 <body><main>
   <h1>The Broken Oath Tavern</h1>
   <h2>Privacy Policy</h2>
-  <p>Effective date: December 8, 2026</p>
+  <p>Effective date: December 17, 2026</p>
   <p>Broken Oath Tavern helps Dungeon Masters and players coordinate game sessions. This policy explains how we handle information when you use the app.</p>
   <h2>Information we process</h2>
   <ul>
@@ -28,6 +28,11 @@
   <p>We use this information to provide sign-in, coordinate sessions, process account deletion requests, send deletion notifications, and protect the service from misuse. For example, we derive rate-limit identifiers from IP addresses to limit abusive requests, and our service provider uses approximate network location to route requests and maintain operational logs. Session owners can view responses to their sessions. Session settings control whether individual responses are visible to other participants.</p>
   <p>Dungeon Masters can choose to receive a notification when a player submits availability. We use the device token and a session identifier to deliver the alert and open the relevant session. You can turn notifications off in the app or in your device settings.</p>
   <p>We use Supabase for hosting and authentication, Apple Push Notification service to deliver app notifications, Cloudflare to run the notification scheduler, Healthchecks.io to monitor it, and Gmail for account-deletion notifications. These providers process information needed to provide their services.</p>
+  <h2>Calendar exports</h2>
+  <p>Adding a finalized game to a calendar is optional. The iOS app opens Apple’s event editor with the session title, date and any start and end times. You can save the event to a calendar you choose or cancel. The app does not read your other calendar events.</p>
+  <p>Opening the Google Calendar link sends the session title, date and any start and end times to Google, even if you do not save the event. Google handles that information under its privacy policy.</p>
+  <p>A downloaded or shared .ics file includes the event details and a consistent event identifier so calendar apps can recognize the same game. The app generates this identifier without including the guest session ID or a link to the session. Anyone who receives the file can read the event details.</p>
+  <p>Calendar exports omit the session description, player list, availability responses and private edit links. Anyone who can view your calendar may see the event details. Calendar events and exported files are separate copies. Changes or deletions in The Broken Oath Tavern do not update or remove them.</p>
   <h2>Retention and account deletion</h2>
   <p>We keep account and session information as needed to provide the service. A signed-in Dungeon Master can request account deletion in Account Settings. Fulfillment includes an administrator step. Deletion removes the account's owned sessions and associated participant responses and availability, as well as that account's participation in other sessions. The app explains the effects before a request is submitted.</p>
   <p>Device registrations are removed when you sign out or turn off notifications in the app. Eligible completed notification records are scheduled for cleanup after 90 days; pending and failed records may be retained for investigation.</p>
